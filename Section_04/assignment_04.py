@@ -11,19 +11,53 @@ grow_string('ab') → 'aab'
 
 # Your Code Below:
 
-def grow_string(word):
-    result = ''
-    for i in range(len(word)):
-        result = result + word[0:i+1]
+def string_stretcher(str):
+    emp_str = ''
+    for i in range(len(str)):
+        emp_str = emp_str + str[0:i+1]
 
-    return result
-
-print(grow_string('Code'))
+    return emp_str
 
 
+print(string_stretcher('Code'))
 
-string = 'Code'
-print(string[0:1])
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#
+# def grow_string(word):
+#     result = ''
+#     for i in range(len(word)):
+#         result = result + word[0:i+1]
+#
+#     return result
+#
+# print(grow_string('Code'))
+#
+#
+#
+# string = 'Code'
+# print(string[0:1])
 
 
 

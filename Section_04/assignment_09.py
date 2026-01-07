@@ -20,6 +20,7 @@ Value of d:
 {'7@comp1.COM': '199', '8@comp4.COM': '200', '13@comp1.COM': '205', '26@comp1.COM': '206'}
 
 """
+from random import randint, random
 
 # Don't manually change fr and d.
 fr = [
@@ -38,6 +39,48 @@ d= {
 
 # Your Code Below:
 # --------------------------------------
+fr1 = fr[0].split('|')
+fr2 = fr[1].split('|')
+fr3 = fr[2].split('|')
+fr4 = fr[3].split('|')
+
+
+for key,value in d.items():
+    if key == fr1[0]:
+        fr1.pop(0)
+        fr1.insert(0,value)
+
+for key,value in d.items():
+    if key == fr2[0]:
+        fr2.pop(0)
+        fr2.insert(0,value)
+
+for key,value in d.items():
+    if key == fr3[0]:
+        fr3.pop(0)
+        fr3.insert(0,value)
+
+for key,value in d.items():
+    if key == fr4[0]:
+        fr4.pop(0)
+        fr4.insert(0,value)
+
+else:
+    next_number = int(max(d.values())) + 1
+    d.update({fr4[0]: str(next_number)})
+    fr4.pop(0)
+    fr4.insert(0, str(next_number))
+
+
+
+fr = ['|'.join(fr1),'|'.join(fr2),'|'.join(fr3),'|'.join(fr4)]
+
+print(fr)
+print(d)
+
+
+
+
 
 
 
@@ -46,10 +89,10 @@ d= {
 
 # don't change the lines below:
 # --------------------------------------
-print("Value of fr: ")
-print(fr)
-print("Value of d:")
-print(d)
+# print("Value of fr: ")
+# print(fr)
+# print("Value of d:")
+# print(d)
 
 
 

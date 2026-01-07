@@ -16,20 +16,42 @@ first3([1, 2, 3, 4, 5]) → False
 # Your Code Below:
 
 def first_folder(lst):
-    for i in lst[0:3]:
-        if i == 6:
+    for num in lst[0:3]:
+        if num == 6:
             return True
 
     return False
 
-
-print(first_folder([4,5,7]))
-
+print(first_folder([1,2,6]))
 
 
-print(first_folder([1,2,6,3,0,0])) # true
-print(first_folder([1,2,3,3,0,6])) # false
-print(first_folder([1,6]))
+
+
+
+
+
+
+
+
+
+
+
+
+# def first_folder(lst):
+#     for i in lst[0:3]:
+#         if i == 6:
+#             return True
+#
+#     return False
+#
+#
+# print(first_folder([4,5,7]))
+#
+#
+#
+# print(first_folder([1,2,6,3,0,0])) # true
+# print(first_folder([1,2,3,3,0,6])) # false
+# print(first_folder([1,6]))
 
 
 

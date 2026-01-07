@@ -17,23 +17,52 @@ last2('axxxaaxx') → 2
 """
 
 # Your Code Below:
-def last2(str):
-    sub_str = str[-2:]
-    count = 0
 
+def last2(str):
+    count = 0
     for i in range(len(str)-2):
-        sub = str[i:i+2]
-        if sub == sub_str:
+        if str[i:i+2] == str[-2:]:
             count = count + 1
+
     return count
 
-    # if sub_str in str[:-2]:
-    #     return count
+print(last2('axxxaaxx'))
 
 
-print(last2('hixxhi')) #→ 1
-print(last2('xaxxaxaxx')) #→ 1
-print(last2('axxxxaaxx')) #→ 3
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#
+# def last2(str):
+#     sub_str = str[-2:]
+#     count = 0
+#
+#     for i in range(len(str)-2):
+#         sub = str[i:i+2]
+#         if sub == sub_str:
+#             count = count + 1
+#     return count
+#
+#     # if sub_str in str[:-2]:
+#     #     return count
+#
+#
+# print(last2('hixxhi')) #→ 1
+# print(last2('xaxxaxaxx')) #→ 1
+# print(last2('axxxxaaxx')) #→ 3
 
 
 

@@ -14,6 +14,41 @@ dog, fish and bird and make them eat and move.
 """
 # Your Code Below:
 
+class Animal:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def eat(self):
+        print("Animal is eating")
+
+class Dog(Animal):
+    def move(self):
+        print("Dog is running")
+
+class Fish(Animal):
+    def move(self):
+        print("Fish is swimming")
+
+class Bird(Animal):
+    def move(self):
+        print("Bird is flying")
+
+
+dog1 = Dog("John", 33)
+dog1.move()
+dog1.eat()
+
+fish1 = Fish("Jack", 22)
+fish1.move()
+fish1.eat()
+
+bird1 = Bird('Jason', 18)
+bird1.move()
+bird1.eat()
+
+
+
 
 
 
